@@ -98,7 +98,6 @@
   \href{https://github.com/pngocthach}{github.com/pngocthach} | \href{http://www.linkedin.com/in/pham-ngoc-thach}{LinkedIn} & Mobile: \href{tel:+84886901311}{+84 886 901 311} \\
 \end{tabular*}
 
-
 %-----------SKILLS-----------------
 \section{Skills}
   \begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
@@ -113,30 +112,27 @@
       {\href{https://sonat.vn}{Sonat Game Studio}}{Hanoi, Vietnam}
       {Software Engineer}{Nov 2024 -- Present}
       \resumeItemListStart
+        \item\small\textbf{Game Service Platform (NestJS, Go, MongoDB, Redis, Kafka, gRPC, Docker, Testcontainers)}
+        \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
+          \item\small{Developed a microservices system for online features of 7 mobile games, serving over 1.6 million users.}
+          \item\small{Migrated API Gateway Service from Node.js to Go, boosting throughput and resource efficiency; ensured stability using Testcontainers.}
+          \item\small{Used Redis for high-concurrency leaderboards and tournaments while minimizing response latency.}
+          \item\small{Supported large-scale bot players in tournaments and leaderboards; applied batched Redis updates so many synthetic participants did not overwhelm write paths or latency.}
+          \item\small{Employed Redis-backed distributed locks (TTL) to coordinate batch and reconciliation jobs across instances, preventing overlapping work and duplicate processing.}
+          \item\small{Optimized inter-service communication via gRPC and event-driven Kafka messaging.}
+          \item\small{Created multi-stage Dockerfiles (build/runtime separation) for services to produce smaller, reproducible container images.}
+        \end{itemize}\vspace{4pt}
         \item\small\textbf{Revenue Prediction Service (LightGBM, FastAPI, TanStack Start)}
         \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
           \item\small{Developed machine learning models using LightGBM to predict revenue for advertising campaigns, achieving an average RMSE $\sim$9.88 and R$^2$ above 0.90.}
           \item\small{Built a prediction API (FastAPI) and a model monitoring system to track performance.}
           \item\small{Implemented a frontend dashboard with TanStack Start for visualization and model insights.}
         \end{itemize}\vspace{4pt}
-        \item\small\textbf{Game Service Platform (NestJS, Go, MongoDB, Redis, Debezium, Kafka, gRPC, Testcontainers)}
-        \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
-          \item\small{Developed a microservices system for online features of 7 mobile games, serving over 1.6 million users.}
-          \item\small{Migrated API Gateway Service from Node.js to Go, boosting throughput and resource efficiency; ensured stability using Testcontainers.}
-          \item\small{Used Redis to implement high-concurrency features (leaderboards, tournaments) while minimizing response latency.}
-          \item\small{Utilized Debezium for real-time data synchronization across microservices.}
-          \item\small{Optimized inter-service communication via gRPC and event-driven Kafka messaging.}
-        \end{itemize}\vspace{4pt}
         \item\small\textbf{Game Design Tool (Python, Streamlit, FastAPI, LightGBM)}
         \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
           \item\small{Automated solvability verification of 1,200+ levels with a state-space search algorithm.}
           \item\small{Boosted level design productivity with an internal tool that auto-generates puzzle levels.}
           \item\small{Built LightGBM models to predict level difficulty, achieving R$^2$ $\sim$0.88.}
-        \end{itemize}\vspace{4pt}
-        \item\small\textbf{Internal Tracking SDK (C\#, Unity)}
-        \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
-          \item\small{Developed a C\# SDK for internal game tracking system, optimized for minimal impact on game performance.}
-          \item\small{Ensured data integrity and reliable delivery for integration across all company games.}
         \end{itemize}\vspace{4pt}
         \item\small\textbf{Customer Support AI Agent (NestJS, Ollama, BAML)}
         \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
@@ -150,18 +146,18 @@
   \begin{itemize}[leftmargin=*, nosep, itemsep=4pt]
     \vspace{-1pt}\item
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{NxN Tic-tac-toe AI Agent} & \href{https://github.com/pngocthach/tictactoe-ai}{github.com/pngocthach/tictactoe-ai} \\
-    \end{tabular*}\vspace{2pt}
-    \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
-      \item\small{Built a full-stack Tic-Tac-Toe game with Go and HTMX featuring an AI opponent using the Alpha-Beta Pruning search algorithm.}
-    \end{itemize}
-    \vspace{4pt}\vspace{-1pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{HTTP Server from scratch} & \href{https://github.com/pngocthach/httpfromtcp}{github.com/pngocthach/httpfromtcp} \\
     \end{tabular*}\vspace{2pt}
     \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
       \item\small{Built an HTTP server via raw TCP sockets with manual request/response parsing.}
       \item\small{Utilized Goroutines to handle concurrent client connections and optimize throughput.}
+    \end{itemize}
+    \vspace{4pt}\vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{NxN Tic-tac-toe AI Agent} & \href{https://github.com/pngocthach/tictactoe-ai}{github.com/pngocthach/tictactoe-ai} \\
+    \end{tabular*}\vspace{2pt}
+    \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
+      \item\small{Built a full-stack Tic-Tac-Toe game with Go and HTMX featuring an AI opponent using the Alpha-Beta Pruning search algorithm.}
     \end{itemize}
   \end{itemize}
 
