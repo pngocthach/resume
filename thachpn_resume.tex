@@ -103,7 +103,7 @@
 \section{Skills}
   \begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
     \item\small{\textbf{Programming Languages}{: Go, TypeScript, Python, JavaScript}}
-    \item\small{\textbf{Technology}{: NestJS, FastAPI, Docker, MongoDB, PostgreSQL, Redis, Kafka, gRPC, LightGBM, Linux}}
+    \item\small{\textbf{Technology}{: NestJS, FastAPI, Docker, MongoDB, PostgreSQL, Redis, Kafka, gRPC, Debezium, LightGBM}}
   \end{itemize}
 
 %-----------EXPERIENCE-----------------
@@ -113,19 +113,22 @@
       {\href{https://sonat.vn}{Sonat Game Studio}}{Hanoi, Vietnam}
       {Software Engineer}{Nov 2024 -- Present}
       \resumeItemListStart
+        \item\small\textbf{Game Service Platform (NestJS, MongoDB, Redis, Debezium, Kafka, gRPC)}
+        \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
+          \item\small{Developed a microservices system for online features of 7 mobile games, serving over 1.6 million users.}
+          \item\small{Implemented features such as leaderboards and tournaments with Redis while minimizing response latency.}
+          \item\small{Built data workflows using Debezium, Kafka, and gRPC across microservices.}
+        \end{itemize}\vspace{4pt}
+      \item\small\textbf{BI AI Agent (Pi Agent, MCP, Hono, React)} \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
+         \item\small{Built an internal BI AI agent using the Pi agent harness via the Pi SDK, providing natural-language access to analytics, campaign management, and A/B testing workflows.}
+         \item\small{Developed an MCP server that connected to internal APIs for game analytics, dashboards, campaign operations, and A/B testing.}
+         \item\small{Built backend services with Hono and a React frontend for user interactions.}
+        \end{itemize}\vspace{4pt}
         \item\small\textbf{Revenue Prediction Service (LightGBM, FastAPI, TanStack Start)}
         \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
           \item\small{Developed machine learning models using LightGBM to predict revenue for advertising campaigns, achieving an average RMSE $\sim$9.88 and R$^2$ above 0.90.}
           \item\small{Built a prediction API (FastAPI) and a model monitoring system to track performance.}
           \item\small{Implemented a frontend dashboard with TanStack Start for visualization and model insights.}
-        \end{itemize}\vspace{4pt}
-        \item\small\textbf{Game Service Platform (NestJS, Go, MongoDB, Redis, Debezium, Kafka, gRPC, Testcontainers)}
-        \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
-          \item\small{Developed a microservices system for online features of 7 mobile games, serving over 1.6 million users.}
-          \item\small{Migrated API Gateway Service from Node.js to Go, boosting throughput and resource efficiency; ensured stability using Testcontainers.}
-          \item\small{Used Redis to implement high-concurrency features (leaderboards, tournaments) while minimizing response latency.}
-          \item\small{Utilized Debezium for real-time data synchronization across microservices.}
-          \item\small{Optimized inter-service communication via gRPC and event-driven Kafka messaging.}
         \end{itemize}\vspace{4pt}
         \item\small\textbf{Game Design Tool (Python, Streamlit, FastAPI, LightGBM)}
         \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
@@ -173,22 +176,6 @@
       {Bachelor of Computer Science; GPA: 3.36}{Sep 2021 -- Jun 2025}
     \resumeSubItem{IELTS}{6.5}
   \resumeSubHeadingListEnd
-
-%-----------OLD CONTENT (commented out)-----------------
-% \resumeSubheading
-%   {Georgia Institute of Technology}{Atlanta, GA}
-%   {Master of Science in Computer Science; GPA: 4.00}{Aug 2012 -- Dec 2013}
-% \resumeSubheading
-%   {Birla Institute of Technology and Science}{Pilani, India}
-%   {Bachelor of Engineering in Electrical and Electronics; GPA: 3.66 (9.15/10.0)}{Aug 2008 -- July 2012}
-% \resumeSubheading {Google}{Mountain View, CA}{Software Engineer}{Oct 2016 -- Present}
-% \resumeSubheading {Coursera}{Mountain View, CA}{Senior Software Engineer}{Jan 2014 -- Oct 2016}
-% \resumeSubheading {Lucena Research}{Atlanta, GA}{Data Scientist}{Summer 2012 and 2013}
-% \resumeSubheading {Georgia Institute of Technology}{Atlanta, GA}{Research and Teaching Assistant}{Jan 2012 -- Dec 2013}
-% \resumeSubItem{QuantSoftware Toolkit}{Open source Python library for financial data analysis and machine learning for finance.}
-% \resumeSubItem{GitHub Visualization}{Data visualization of Git log data using D3 to analyze project trends over time.}
-% \resumeSubItem{Recommendation System}{Music and movie recommender systems using collaborative filtering on public datasets.}
-% \resumeSubItem{Mac Setup}{Book that gives step-by-step instructions on setting up developer environment on macOS.}
 
 %-------------------------------------------
 \end{document}
