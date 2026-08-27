@@ -32,6 +32,7 @@
 \addtolength{\textwidth}{1in}
 \addtolength{\topmargin}{-.5in}
 \addtolength{\textheight}{1.0in}
+\addtolength{\textheight}{0.35in}
 
 \urlstyle{same}
 
@@ -100,12 +101,11 @@
 
 
 %-----------SKILLS-----------------
-\section{Skills}
+\section{Technical Skills}
   \begin{itemize}[leftmargin=*, nosep, itemsep=2pt]
-    \item\small{\textbf{Programming Languages}{: Go, TypeScript, Python, JavaScript}}
-    \item\small{\textbf{Technology}{: NestJS, FastAPI, Docker, MongoDB, PostgreSQL, Redis, Kafka, gRPC, Debezium, LightGBM}}
+    \item\small{\textbf{Languages}{: Python, TypeScript, JavaScript, Go, C\#}}
+    \item\small{\textbf{Technologies}{: FastAPI, Hono, NestJS, React, PostgreSQL, Kafka, Redis, gRPC, LightGBM}}
   \end{itemize}
-
 %-----------EXPERIENCE-----------------
 \section{Experience}
   \resumeSubHeadingListStart
@@ -113,41 +113,40 @@
       {\href{https://sonat.vn}{Sonat Game Studio}}{Hanoi, Vietnam}
       {Software Engineer}{Nov 2024 -- Present}
       \resumeItemListStart
-      \item\small\textbf{BI AI Agent (Pi Agent, MCP, Hono, React)} \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
-         \item\small{Built an internal BI AI agent using the Pi agent harness via the Pi SDK, providing natural-language access to analytics, campaign management, and A/B testing workflows.}
-         \item\small{Developed an MCP server that connected to internal APIs for game data, dashboards, campaign management, and A/B testing.}
-         \item\small{Built backend services with Hono and a React frontend for user interactions.}
+      \item\small\textbf{Business Intelligence MCP Server (TypeScript, Hono)}
+        \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
+          \item\small{Built an MCP server connecting LLMs to the company’s internal Business Intelligence system through \textbf{100+ API endpoints} spanning analytics, reporting, campaign management, A/B testing, monetization, and game operations.}
+          \item\small{Enabled users to query business data, analyze metrics, and manage supported workflows through natural-language requests.}
+          \item\small{Built an MCP App for generating interactive charts and dashboards from internal Business Intelligence data.}
+        \end{itemize}\vspace{4pt}
+        \item\small\textbf{Business Intelligence AI Agent (TypeScript, Hono, React)}
+        \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
+         \item\small{Built a web-based BI AI agent with React and Hono, using the Pi SDK to provide a natural-language interface for internal analytics and business workflows.}
         \end{itemize}\vspace{4pt}
         \item\small\textbf{Game Service Platform (NestJS, MongoDB, Redis, Debezium, Kafka, gRPC)}
         \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
-          \item\small{Developed a microservices system for online features of 7 mobile games, serving over 1.6 million users.}
-          \item\small{Implemented features such as leaderboards and tournaments with Redis while minimizing response latency.}
-          \item\small{Built data workflows using Debezium, Kafka, and gRPC across microservices.}
+          \item\small{Built and maintained NestJS microservices powering online features across \textbf{7 mobile games} serving \textbf{1.6M+ users}.}
+          \item\small{Implemented Redis-backed leaderboards and tournaments with low-latency access patterns.}
+          \item\small{Built event-driven data workflows with Debezium and Kafka, and enabled cross-service communication with gRPC.}
         \end{itemize}\vspace{4pt}
-        \item\small\textbf{Revenue Prediction Service (LightGBM, FastAPI, TanStack Start)}
+        \item\small\textbf{Revenue Prediction Service (Python, LightGBM, FastAPI, TanStack Start)}
         \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
-          \item\small{Developed machine learning models using LightGBM to predict revenue for advertising campaigns, achieving an average RMSE $\sim$9.88 and R$^2$ above 0.90.}
-          \item\small{Built a prediction API (FastAPI) and a model monitoring system to track performance.}
-          \item\small{Implemented a frontend dashboard with TanStack Start for visualization and model insights.}
+          \item\small{Trained LightGBM models to predict advertising-campaign revenue, achieving an average \textbf{RMSE of $\sim$9.88} and \textbf{$R^2 > 0.90$}.}
+          \item\small{Built a FastAPI prediction service and model-monitoring system to track model performance.}
         \end{itemize}\vspace{4pt}
         \item\small\textbf{Game Design Tool (Python, Streamlit, FastAPI, LightGBM)}
         \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
-          \item\small{Automated solvability verification of 1,200+ levels with a state-space search algorithm.}
-          \item\small{Boosted level design productivity with an internal tool that auto-generates puzzle levels.}
-          \item\small{Built LightGBM models to predict level difficulty, achieving R$^2$ $\sim$0.88.}
-        \end{itemize}\vspace{4pt}
-        \item\small\textbf{Internal Tracking SDK (C\#, Unity)}
-        \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
-          \item\small{Developed a C\# SDK for internal game tracking system, optimized for minimal impact on game performance.}
-          \item\small{Ensured data integrity and reliable delivery for integration across all company games.}
+          \item\small{Automated solvability verification for \textbf{1,200+ puzzle levels} with a state-space search algorithm.}
+          \item\small{Trained LightGBM models to predict level difficulty, achieving $R^2 \sim 0.88$.}
         \end{itemize}\vspace{4pt}
         \item\small\textbf{Customer Support AI Agent (NestJS, Ollama, BAML)}
         \begin{itemize}[label=$\circ$, topsep=1pt, itemsep=2pt]
-          \item\small{Automated 90\% of the customer review response process by building a backend system (NestJS) that integrated with a self-hosted LLM (Ollama) and BAML for structured outputs to auto-classify, tag reviews, and generate replies.}
+            \item\small{Automated \textbf{90\%} of the customer-review response process with a NestJS backend integrating Ollama and BAML for structured outputs, auto-classification, tagging, and reply generation.}
         \end{itemize}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
+\vspace{5pt}
 %-----------PROJECTS-----------------
 \section{Projects}
   \begin{itemize}[leftmargin=*, nosep, itemsep=4pt]
